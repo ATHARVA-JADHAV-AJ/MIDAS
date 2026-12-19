@@ -1,4 +1,4 @@
-# Project Midas 🛡️
+# Project Midas 
 
 **Sovereign, Air-Gapped Agentic AI Operating System**  
 *SIH 2026 Grand Finale Architecture*
@@ -7,7 +7,7 @@ Project Midas is an enterprise-grade, fully autonomous Agentic AI workbench desi
 
 ---
 
-## 🚀 Core Architecture & Features
+## Core Architecture & Features
 
 ### 1. True Agentic Loop (ReAct)
 Midas isn't a static chatbot; it's an autonomous agent. Using a custom LangGraph state machine, the agent employs a **Plan → Act → Observe → Iterate** loop. It breaks ambiguous tasks into multi-step execution plans (e.g., Vision Extract → Code Execute → Document Generation) and autonomously self-corrects if its code fails during execution.
